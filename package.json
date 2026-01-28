@@ -1,0 +1,23 @@
+{
+  "name": "broadvail-datathon",
+  "version": "1.0.0",
+  "description": "BroadVail Finance Track - Complete Hackathon Project",
+  "scripts": {
+    "install-all": "pip install -r requirements.txt && cd frontend && npm install",
+    "train": "python train_models.py",
+    "predict": "python predict.py",
+    "backend": "cd backend && python app.py",
+    "frontend": "cd frontend && npm start",
+    "start": "./start.sh"
+  },
+  "keywords": [
+    "datathon",
+    "machine-learning",
+    "apartment-analytics",
+    "react",
+    "flask"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

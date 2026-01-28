@@ -1,0 +1,81 @@
+.predictions-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 1.1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.predictions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.predictions-table thead {
+  background: rgba(74, 144, 226, 0.2);
+}
+
+.predictions-table th {
+  padding: 16px;
+  text-align: left;
+  color: #4a90e2;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(74, 144, 226, 0.3);
+}
+
+.predictions-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(74, 144, 226, 0.1);
+  color: #cbd5e0;
+}
+
+.predictions-table tbody tr:hover {
+  background: rgba(74, 144, 226, 0.1);
+}
+
+.ubid-cell {
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: #a0aec0;
+}
+
+.growth-cell {
+  font-weight: 600;
+  color: #4a90e2;
+  font-size: 1.1rem;
+}
+
+.time-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.time-badge.pre {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.time-badge.post {
+  background: rgba(80, 200, 120, 0.2);
+  color: #50c878;
+  border: 1px solid rgba(80, 200, 120, 0.3);
+}
+
